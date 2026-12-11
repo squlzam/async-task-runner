@@ -1,0 +1,16 @@
+{
+  "name": "async-task-runner",
+  "version": "0.1.0",
+  "description": "Run async jobs with concurrency limits, retries and timeouts",
+  "author": "Syed Qulzam Abbas",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^3.2.7"
+  }
+}
